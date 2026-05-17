@@ -1,0 +1,3 @@
+id,username,email,password_hash,phone,role,created_at,login_attempts,locked_until
+1,admin,admin@system.com,4cc81991bcf712d0a5f9053fc683f5df:09981454e51268a1205223cfe3c7229447f0d415cf3a6ad19474e854cf791581,0000000000,Admin,2026-05-17 19:56:43,0,
+2,ali,ali@gmail.com,c109485f51f706daa8efc6c831e23593:6ea9dc62a2f457e18d2fdca01d47517135a61d7700dff97f426ea20ea6cf94fe,0310987654,User,2026-05-17 19:58:37,0,
